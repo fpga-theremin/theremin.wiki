@@ -9,7 +9,8 @@ Sections
 --------
 
 * [[Choosing hardware|choosing-hardware]]
-* [[Cabinet Design|cabinet-design]]
+* [[Cabinet Design|Cabinet-design]]
+* [[Oscillator design|Oscillator-design]]
 
 Links
 -----
