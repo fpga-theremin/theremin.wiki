@@ -73,8 +73,32 @@ So...
 Waveshare 4.3" LCD with parallel RGB interface and resistive touch controller accessible via SPI is selected for project.
 
 
-Final list of hardware components
----------------------------------
+Audio I/O
+---------
+
+At least, digital theremin requires mono line out to connect to amp.
+
+Stereo instead of mono output may be useful sometimes. Synthesizer might produce some nice stereo effects.
+
+Headphones output is nice to have. For pitch preview feature with headphones, separate audio out with amplifier is needed.
+
+Line input may allow mixing accompaniment to line out and/or headphone output.
+
+Cora Z7 doesn't have embedded audio I/O.
+
+Although it's easy to implement sigma-delta DAC on FPGA, it requires additional filtering / amplification. Too much soldering for me. 
+Internal 12bit ADC is not enough for audio input.
+So, it's better to choose some ready solution (PMod format is ideal for interfacing to Diligent boards).
+
+Cora board has two PMod connectors which can be used for audio i/o PMods.
+
+For line in and out, PMod I2S2 is a good solution. It provides 24bit stereo DAC and ADC with sampling rate 48KHz or higher, with I2S interface.
+
+PMod AMP3 provides 24bit stereo DAC with amplification enough for feeding headphones.
+
+
+Final list of main hardware components
+--------------------------------------
 
 * Diligent Cora Z7 FPGA board
 * Waveshare 4.3" LCD with touch controller (B)
