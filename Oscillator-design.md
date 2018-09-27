@@ -62,3 +62,44 @@ Bad example of digital theremin with high latency is Moog Theremini (it's latenc
 
 With FPGA it's possible to create design with latency of a few samples (e.g, 0.05ms or 0.1ms).
 
+Schematic
+---------
+
+Schematic is based on design proposed by TW forum user dewster.
+
+![Oscillator Schematic](https://fpga-theremin.github.io/theremin/images/construction/digital_theremin_sensor_oscillator_schematic_rev01.png)
+
+Inductor
+--------
+
+Inductor is important part of theremin design.
+
+It should have high Q.
+
+It's better just make air core DIY inductor.
+
+Choosing some stuff for frame and mounting.
+
+![Inductor Construction](https://fpga-theremin.github.io/theremin/images/construction/coils_frame.jpg )
+
+Take 25mm plastic pipe with mounting clips, cut 6cm long piece, wind 0.1mm coil-to-coil.
+
+Volume and pitch oscillators must have different frequencies.
+
+Usually volume oscillator frequency is selected to be lower - winding length twice longer than for pitch oscillator helps.
+
+
+PCB
+---
+
+Creating schematics and simulating in LTSpice.
+
+Routing PCB in DipTrace freeware version.
+
+![Oscillator PCB](https://fpga-theremin.github.io/theremin/images/construction/digital_theremin_sensor_oscillator_pcb_rev01.png)
+
+Photo of PCB manufactured by DirtyPCBs:
+
+![Oscillator PCB Photo](https://fpga-theremin.github.io/theremin/images/construction/theremin_oscillator_pcb_photo.jpg)
+
+
