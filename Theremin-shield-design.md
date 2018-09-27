@@ -33,3 +33,5 @@ PCB
 ![Cora Z7](https://fpga-theremin.github.io/theremin/images/construction/cora_z7_theremin_shield_pcb_photo.jpg)
 
 This design is [shared on DirtyPCBs](http://dirtypcbs.com/store/designer/details/Buggins/6144/digital-theremin-cora-z7-shield) site.
+
+NOTE: Core Z7 unsoldered connector routed on this PCB is actually useless since it shares pins from Arduino/ChipKit connector.
