@@ -18,6 +18,17 @@ Requirements for shield
 * Connector with 8 analog in (ADC) inputs for rear panel (e.g. for pedals/buttons) - PMod compatible
 * Connector with 8 digital i/o lines in PMod form factor and 10K Ohm pull-ups, e.g. to support 2 encoders, 1 button, 1 LED.
 
+LCD connector
+-------------
+
+Waveshare LCD uses 40-pin connector.
+
+24bit RGB is overkill, and there are not enough free pins on Arduino/chipkit connector.
+Let's use RGB 4-4-4 (12 bits) instead of RGB 8-8-8 (24 bits). Lower half of color component may be populated with the same value as higher half.
+
+
+PCB
+---
 
 ![Cora Z7](https://fpga-theremin.github.io/theremin/images/construction/cora_z7_theremin_shield_pcb_photo.jpg)
 
