@@ -45,3 +45,6 @@ Plywood laser cut technology
 * Making laser cut design simplifies building of cabinet. Less work, better result.
 * Glue + a few screws - easy to assemble.
 
+Laser cut design:
+
+![Oscillator PCB Photo](https://fpga-theremin.github.io/theremin/images/construction/cabinet_plywood_laser_cut_design.png)
