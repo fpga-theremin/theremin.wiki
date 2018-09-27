@@ -7,20 +7,39 @@ The goal of project is to design modern digital [theremin](https://en.wikipedia.
 * Low latency
 * High sensitivity
 * Pitch antenna adjustable linearity
-* Rich sound
+* Pitch preview with LCD and/or headphones
+* Rich sound - powerful synthesizer
+* Line in/out
+* Headphones out
+* LCD touch GUI
+
+Cabinet design is suitable for other DIY theremin projects - both digital and analog.
+
+Oscillator design is suitable for other digital theremin designs (not only FPGA).
+
 
 Sections
 --------
+
+Hardware:
 
 * [[Choosing hardware|Choosing-hardware]]
 * [[Cabinet design|Cabinet-design]]
 * [[Oscillator design|Oscillator-design]]
 * [[Theremin shield for Cora Z7|Theremin-shield-design]]
+
+FPGA programming:
+
+* [[Theremin sensor IP][theremin-sensor-controller-ip]]
+* [[LCD parallel interface IP][lcd-controller-ip]]
+* [[Resistive touch controller IP][touch-controller-ip]]
+* [[I2S audio i/o IP][i2s-audio-io-ip]]
+* [[I2C interface][i2c-interface-controller-ip]]
+
+Others:
+
 * [[List of components with prices|list-of-components]]
 
-Cabinet design is suitable for other DIY theremin projects - both digital and analog.
-
-Oscillator design is suitable for other digital theremin designs (not only FPGA).
 
 
 Links
