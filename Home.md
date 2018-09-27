@@ -15,7 +15,8 @@ Sections
 * [[Choosing hardware|Choosing-hardware]]
 * [[Cabinet design|Cabinet-design]]
 * [[Oscillator design|Oscillator-design]]
-* [[Theremin shield for Cora Z7|Theremin-shield-for-Cora-Z7-design]]
+* [[Theremin shield for Cora Z7|Theremin-shield-design]]
+* [[List of components with prices|list-of-components]]
 
 Cabinet design is suitable for other DIY theremin projects - both digital and analog.
 
