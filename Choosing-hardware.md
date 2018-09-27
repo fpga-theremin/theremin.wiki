@@ -51,6 +51,10 @@ I've chosen Diligent Cora Z7 board - FPGA development board on Zynq.
 * $99 for single ARM core version
 * $129 for dual ARM cores with 20% bigger FPGA resources
 
+Photo of my Cora Z7-10 with two PMods:
+
+![Cora Z7](https://fpga-theremin.github.io/theremin/images/construction/cora_z7_with_pmods_photo.jpg)
+
 LCD touch screen
 ----------------
 
@@ -72,6 +76,7 @@ So...
 
 Waveshare 4.3" LCD with parallel RGB interface and resistive touch controller accessible via SPI is selected for project.
 
+![Waveshare 4.3 inch LCD](https://fpga-theremin.github.io/theremin/images/construction/waveshare_4.3inch_480x272_Touch_LCD_B_photo1_small.jpg)
 
 Audio I/O
 ---------
@@ -100,10 +105,10 @@ PMod AMP3 provides 24bit stereo DAC with amplification enough for feeding headph
 Final list of main hardware components
 --------------------------------------
 
-* Diligent Cora Z7 FPGA board
-* Waveshare 4.3" LCD with touch controller (B)
-* Diligent PMod I2S2 - line in/out
-* Diligent PMod AMP3 - output for headphones
+* $99 Diligent [Cora Z7](https://reference.digilentinc.com/reference/programmable-logic/cora-z7/reference-manual) FPGA board
+* $17.99 [Waveshare 4.3" LCD with touch controller (B)](https://www.waveshare.com/4.3inch-480x272-touch-lcd-b.htm)
+* $21.99 Diligent [PMod I2S2](https://reference.digilentinc.com/reference/pmod/pmodi2s2/reference-manual) - line in/out
+* $9.99 Diligent [PMod AMP3](https://reference.digilentinc.com/reference/pmod/pmodamp3/start) - output for headphones
 
 
 
