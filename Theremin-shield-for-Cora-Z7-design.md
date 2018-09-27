@@ -19,6 +19,6 @@ Requirements for shield
 * Connector with 8 digital i/o lines in PMod form factor and 10K Ohm pull-ups, e.g. to support 2 encoders, 1 button, 1 LED.
 
 
-![Cora Z7](https://fpga-theremin.github.io/theremin/images/construction/D:\projects\fpga-theremin\images\construction\cora_z7_theremin_shield_pcb_photo.jpg)
+![Cora Z7](https://fpga-theremin.github.io/theremin/images/construction/cora_z7_theremin_shield_pcb_photo.jpg)
 
 This design is [shared on DirtyPCBs](http://dirtypcbs.com/store/designer/details/Buggins/6144/digital-theremin-cora-z7-shield) site.
