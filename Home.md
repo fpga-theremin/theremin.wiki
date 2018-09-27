@@ -12,9 +12,10 @@ The goal of project is to design modern digital [theremin](https://en.wikipedia.
 Sections
 --------
 
-* [[Choosing hardware|choosing-hardware]]
-* [[Cabinet Design|Cabinet-design]]
+* [[Choosing hardware|Choosing-hardware]]
+* [[Cabinet design|Cabinet-design]]
 * [[Oscillator design|Oscillator-design]]
+* [[Theremin shield for Cora Z7|Theremin-shield-for-Cora-Z7-design]]
 
 Cabinet design is suitable for other DIY theremin projects - both digital and analog.
 
