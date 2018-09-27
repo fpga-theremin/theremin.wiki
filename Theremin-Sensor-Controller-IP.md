@@ -2,6 +2,8 @@ Requirements
 ------------
 
 * Low latency (<= 1 sample interval - 1/48000 of second)
+* High precision and sensitivity
+* AXI4Lite interface with PS (CPU)
 
 
 Oscillator output
@@ -20,8 +22,8 @@ Pitch antenna signal processing stages
 * Moving average filter with adjustable window length (1..1024)
 * Scale to 000000..FFFFFF range for working range of hand distance, clamp to 000000 or FFFFFF if distance exceeds range
 * Convert scaled period value to distance from hand to antenna using lookup table and linear interpolation
-* Convert distance to note number
-* Convert note number to pitch phase increment (fractional part of 0x1000000 of phase increment for single sample)
+* Convert distance to note number using lookup table and interpolation
+* Convert note number to pitch phase increment (fractional part of 0x1000000 of phase increment for single sample) - lookup table and interpolation
 
 Volume antenna signal processing stages
 ---------------------------------------
