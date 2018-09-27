@@ -89,6 +89,15 @@ Volume and pitch oscillators must have different frequencies.
 Usually volume oscillator frequency is selected to be lower - winding length twice longer than for pitch oscillator helps.
 
 
+Interface connector
+-------------------
+
+3-wire interface is enough:
+* Vcc 3.3V
+* GND
+* OSC out signal (3.3V CMOS logic level square, duty cycle ~50%)
+
+
 PCB
 ---
 
