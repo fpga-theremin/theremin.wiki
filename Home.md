@@ -34,7 +34,8 @@ FPGA programming:
 * [[LCD parallel interface IP|lcd-controller-ip]]
 * [[Resistive touch controller IP|touch-controller-ip]]
 * [[I2S audio i/o IP|i2s-audio-io-ip]]
-* [[I2C interface|i2c-interface-controller-ip]]
+* [[I2C interface IP|i2c-interface-controller-ip]]
+
 
 Others:
 
