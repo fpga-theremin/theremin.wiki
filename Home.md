@@ -1,9 +1,13 @@
-Project brief description
--------------------------
+This is FPGA Theremin project Wiki
+----------------------------------
 
 The goal of project is to design modern digital [theremin](https://en.wikipedia.org/wiki/Theremin) implementation.
 
-
+* Reproducible DIY construction
+* Low latency
+* High sensitivity
+* Pitch antenna adjustable linearity
+* Rich sound
 
 Sections
 --------
@@ -11,6 +15,11 @@ Sections
 * [[Choosing hardware|choosing-hardware]]
 * [[Cabinet Design|Cabinet-design]]
 * [[Oscillator design|Oscillator-design]]
+
+Cabinet design is suitable for other DIY theremin projects - both digital and analog.
+
+Oscillator design is suitable for other digital theremin designs (not only FPGA).
+
 
 Links
 -----
