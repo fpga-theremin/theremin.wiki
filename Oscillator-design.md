@@ -111,4 +111,6 @@ Photo of PCB manufactured by DirtyPCBs:
 
 ![Oscillator PCB Photo](https://fpga-theremin.github.io/theremin/images/construction/theremin_oscillator_pcb_photo.jpg)
 
+This design is [shared on DirtyPCBs](http://dirtypcbs.com/store/designer/details/Buggins/6143/digital-theremin-oscillator) site.
+
 
