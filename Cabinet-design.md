@@ -48,3 +48,15 @@ Plywood laser cut technology
 Laser cut design:
 
 ![Oscillator PCB Photo](https://fpga-theremin.github.io/theremin/images/construction/cabinet_plywood_laser_cut_design.png)
+
+Trying to assemble - checking if all sizes are correct:
+
+![Oscillator PCB Photo](https://fpga-theremin.github.io/theremin/images/construction/cabinet_without_cover_photo.jpg)
+
+Pitch antenna side:
+
+![Oscillator PCB Photo](https://fpga-theremin.github.io/theremin/images/construction/cabinet_pitch_antenna_side_photo.jpg)
+
+With cover:
+
+![Oscillator PCB Photo](https://fpga-theremin.github.io/theremin/images/construction/cabinet_with_cover_photo.jpg)
