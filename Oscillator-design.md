@@ -84,6 +84,8 @@ Choosing some stuff for frame and mounting.
 
 Take 25mm plastic pipe with mounting clips, cut 6cm long piece, wind 0.1mm coil-to-coil.
 
+![Inductor Construction](https://fpga-theremin.github.io/theremin/images/construction/inductor_mounting_construction_photo.jpg )
+
 Volume and pitch oscillators must have different frequencies.
 
 Usually volume oscillator frequency is selected to be lower - winding length twice longer than for pitch oscillator helps.
