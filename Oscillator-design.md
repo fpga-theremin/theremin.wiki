@@ -69,6 +69,16 @@ Schematic is based on design proposed by TW forum user dewster.
 
 ![Oscillator Schematic](https://fpga-theremin.github.io/theremin/images/construction/digital_theremin_sensor_oscillator_schematic_rev01.png)
 
+Simulation in LTSpice helps a lot to play with schematics and part nominals to get better result.
+
+Simulation screenshot (red - voltage on antenna, green - on emitter, blue - digital output):
+
+![Oscillator Schematic](https://fpga-theremin.github.io/theremin/images/construction/oscillator_ltspice_sumulation.png)
+
+
+
+LTSpice model is shared [here on git](https://github.com/fpga-theremin/theremin/tree/master/hardware/oscillator)
+
 Inductor
 --------
 
@@ -113,6 +123,8 @@ Photo of PCB manufactured by DirtyPCBs:
 
 ![Oscillator PCB Photo](https://fpga-theremin.github.io/theremin/images/construction/theremin_oscillator_pcb_photo.jpg)
 
-This design is [shared on DirtyPCBs](http://dirtypcbs.com/store/designer/details/Buggins/6143/digital-theremin-oscillator) site.
+PCB in DipTrace format, as well as gerber files are share [here on git](https://github.com/fpga-theremin/theremin/tree/master/hardware/oscillator)
+
+This design is [shared on DirtyPCBs](http://dirtypcbs.com/store/designer/details/Buggins/6143/digital-theremin-oscillator) site as well.
 
 
