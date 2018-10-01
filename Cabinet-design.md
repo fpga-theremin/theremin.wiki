@@ -73,10 +73,6 @@ Glue angle details on cover for centering cover:
 
 ![Cover centering angles](https://fpga-theremin.github.io/theremin/images/construction/cabinet_cover_centering_angles.jpg)
 
-Wooden bars for mounting cover with screws:
-
-![Cover angles](https://fpga-theremin.github.io/theremin/images/construction/cabinet_cover_centering_angles.jpg)
-
 Wooden bars at corners to screw cover to:
 
 ![Cover angles](https://fpga-theremin.github.io/theremin/images/construction/cabinet_glue_wooden_bars_for_screwing_cover.jpg)
