@@ -45,7 +45,7 @@ Plywood laser cut technology
 * Making laser cut design simplifies building of cabinet. Less work, better result.
 * Glue + a few screws - easy to assemble.
 
-Laser cut design:
+Laser cut design file for 8mm birch plywood:
 
 ![Cabinet laser cut design](https://fpga-theremin.github.io/theremin/images/construction/cabinet_plywood_laser_cut_design.png)
 
