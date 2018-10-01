@@ -47,19 +47,39 @@ Plywood laser cut technology
 
 Laser cut design:
 
-![Oscillator PCB Photo](https://fpga-theremin.github.io/theremin/images/construction/cabinet_plywood_laser_cut_design.png)
+![Cabinet laser cut design](https://fpga-theremin.github.io/theremin/images/construction/cabinet_plywood_laser_cut_design.png)
 
 Trying to assemble - checking if all sizes are correct:
 
-![Oscillator PCB Photo](https://fpga-theremin.github.io/theremin/images/construction/cabinet_without_cover_photo.jpg)
+![Check if all details fit each other](https://fpga-theremin.github.io/theremin/images/construction/cabinet_without_cover_photo.jpg)
 
 Pitch antenna side:
 
-![Oscillator PCB Photo](https://fpga-theremin.github.io/theremin/images/construction/cabinet_pitch_antenna_side_photo.jpg)
+![Pitch antenna side](https://fpga-theremin.github.io/theremin/images/construction/cabinet_pitch_antenna_side_photo.jpg)
 
 With cover:
 
-![Oscillator PCB Photo](https://fpga-theremin.github.io/theremin/images/construction/cabinet_with_cover_photo.jpg)
+![With cover](https://fpga-theremin.github.io/theremin/images/construction/cabinet_with_cover_photo.jpg)
+
+Polish surfaces to remove burned stains:
+
+![Polishing](https://fpga-theremin.github.io/theremin/images/construction/cabinet_polish_surface_before_and_after.jpg)
+
+Glue side walls and legs:
+
+![Glue side wall details](https://fpga-theremin.github.io/theremin/images/construction/cabinet_glue_side_walls_and_legs.jpg)
+
+Glue angle details on cover for centering cover:
+
+![Cover centering angles](https://fpga-theremin.github.io/theremin/images/construction/cabinet_cover_centering_angles.jpg)
+
+Wooden bars for mounting cover with screws:
+
+![Cover angles](https://fpga-theremin.github.io/theremin/images/construction/cabinet_cover_centering_angles.jpg)
+
+Wooden bars at corners to screw cover to:
+
+![Cover angles](https://fpga-theremin.github.io/theremin/images/construction/cabinet_glue_wooden_bars_for_screwing_cover.jpg)
 
 Assembled and polished. Comparing with Etherwave.
 
