@@ -28,6 +28,7 @@ Oscillator connectors are 3-wire
     2         OSC_out   Oscillator signal output
     3         GND       Ground
 
+Connecting oscillators to Cora Z7:
 
     Signal            Cora Z7 pin
     Volume OSC_out
