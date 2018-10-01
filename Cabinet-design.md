@@ -60,3 +60,7 @@ Pitch antenna side:
 With cover:
 
 ![Oscillator PCB Photo](https://fpga-theremin.github.io/theremin/images/construction/cabinet_with_cover_photo.jpg)
+
+Assembled and polished. Comparing with Etherwave.
+
+![Oscillator PCB Photo](https://fpga-theremin.github.io/theremin/images/construction/cabinet_glued_on_etherwave.jpg)
