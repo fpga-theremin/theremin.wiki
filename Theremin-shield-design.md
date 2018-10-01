@@ -18,6 +18,22 @@ Requirements for shield
 * Connector with 8 analog in (ADC) inputs for rear panel (e.g. for pedals/buttons) - PMod compatible
 * Connector with 8 digital i/o lines in PMod form factor and 10K Ohm pull-ups, e.g. to support 2 encoders, 1 button, 1 LED.
 
+Oscillator connectors
+---------------------
+
+Oscillator connectors are 3-wire
+
+    Pin       Name      Description
+    1         Vcc       +5V
+    2         OSC_out   Oscillator signal output
+    3         GND       Ground
+
+
+    Signal            Cora Z7 pin
+    Volume OSC_out
+    Pitch OSC_out
+
+
 LCD connector
 -------------
 
