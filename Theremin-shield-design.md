@@ -23,16 +23,16 @@ Oscillator connectors
 
 Oscillator connectors are 3-wire
 
-    Pin       Name      Description
-    ------    -------   ----------------
-    1         Vcc       +5V
-    2         OSC_out   Oscillator signal output
-    3         GND       Ground
+    Pin       Name        Description
+    ------    -------     ----------------
+    1         Vcc         +3.3V
+    2         OSC_out     Oscillator signal output 3.3V logic level
+    3         GND         Ground
 
 Connecting oscillators to Cora Z7:
 
-    Signal            Cora Z7 pin
-    ---------------   -----------
+    Signal               Cora Z7 pin
+    ---------------      -----------
     Volume OSC_out
     Pitch OSC_out
 
