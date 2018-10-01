@@ -49,6 +49,8 @@ Laser cut design:
 
 ![Cabinet laser cut design](https://fpga-theremin.github.io/theremin/images/construction/cabinet_plywood_laser_cut_design.png)
 
+If you don't need screen on top cover, just edit design with InkScape and remove rectangle hole and mounting holes from cover.
+
 Trying to assemble - checking if all sizes are correct:
 
 ![Check if all details fit each other](https://fpga-theremin.github.io/theremin/images/construction/cabinet_without_cover_photo.jpg)
@@ -80,3 +82,17 @@ Wooden bars at corners to screw cover to:
 Assembled and polished. Comparing with Etherwave.
 
 ![Oscillator PCB Photo](https://fpga-theremin.github.io/theremin/images/construction/cabinet_glued_on_etherwave.jpg)
+
+
+Making front and back panels
+----------------------------
+
+Use aluminum angle profile 40x20x2mm.
+
+TODO...
+
+Mounting Waveshare 4.3" LCD on cabinet cover
+--------------------------------------------
+
+TODO...
+
