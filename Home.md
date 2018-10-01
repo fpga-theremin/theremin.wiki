@@ -51,3 +51,5 @@ Links
 * [Open Theremin Project](http://www.gaudi.ch/OpenTheremin/)
 * [This project's forum topic on TW](http://www.thereminworld.com/Forums/T/32203/lets-design-and-build-cool-but-expensive-fpga-based-theremin)
 * [Dewster's TW forum topic - Let's design build (mostly) digital theremin](http://www.thereminworld.com/Forums/T/28554/lets-design-and-build-a-mostly-digital-theremin) - epically long topic with a lot if interesting ideas
+* [EM Theremin](https://www.cs.nmsu.edu/~rth/EMTheremin.pdf) article by Robert Moog
+
