@@ -6,6 +6,7 @@ The goal of project is to design modern digital [theremin](https://en.wikipedia.
 * Reproducible DIY construction
 * Low latency
 * High sensitivity
+* Less soldering, more programming
 * Pitch antenna adjustable linearity
 * Pitch preview with LCD and/or headphones
 * Rich sound - powerful synthesizer
