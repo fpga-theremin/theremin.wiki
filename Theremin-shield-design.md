@@ -97,4 +97,4 @@ PCB
 
 This design is [shared on DirtyPCBs](http://dirtypcbs.com/store/designer/details/Buggins/6144/digital-theremin-cora-z7-shield) site.
 
-NOTE: Core Z7 unsoldered connector routed on this PCB is actually useless since it shares pins from Arduino/ChipKit connector.
+NOTE: Core Z7 unsoldered connector routed on this PCB is actually useless since it shares pins from Arduino/ChipKit connector. It will be removed in next revision of PCB.
