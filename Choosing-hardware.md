@@ -46,7 +46,7 @@ Xilinx devices look more friendly for me.
 
 AFAIK, Intel/Altera does not provide free license for standalone configuration (e.g. w/o Linux).
 
-I've chosen Diligent Cora Z7 board - FPGA development board on Zynq.
+I've chosen Digilent Cora Z7 board - FPGA development board on Zynq.
 
 * $99 for single ARM core version
 * $129 for dual ARM cores with 20% bigger FPGA resources
@@ -93,7 +93,7 @@ Cora Z7 doesn't have embedded audio I/O.
 
 Although it's easy to implement sigma-delta DAC on FPGA, it requires additional filtering / amplification. Too much soldering for me. 
 Internal 12bit ADC is not enough for audio input.
-So, it's better to choose some ready solution (PMod format is ideal for interfacing to Diligent boards).
+So, it's better to choose some ready solution (PMod format is ideal for interfacing to Difilent boards).
 
 Cora board has two PMod connectors which can be used for audio i/o PMods.
 
@@ -105,10 +105,10 @@ PMod AMP3 provides 24bit stereo DAC with amplification enough for feeding headph
 Final list of main hardware components
 --------------------------------------
 
-* $99 Diligent [Cora Z7](https://reference.digilentinc.com/reference/programmable-logic/cora-z7/reference-manual) FPGA board
+* $99 Digilent [Cora Z7](https://reference.digilentinc.com/reference/programmable-logic/cora-z7/reference-manual) FPGA board
 * $17.99 [Waveshare 4.3" LCD with touch controller (B)](https://www.waveshare.com/4.3inch-480x272-touch-lcd-b.htm)
-* $21.99 Diligent [PMod I2S2](https://reference.digilentinc.com/reference/pmod/pmodi2s2/reference-manual) - line in/out
-* $9.99 Diligent [PMod AMP3](https://reference.digilentinc.com/reference/pmod/pmodamp3/start) - output for headphones
+* $21.99 Digilgent [PMod I2S2](https://reference.digilentinc.com/reference/pmod/pmodi2s2/reference-manual) - line in/out
+* $9.99 Digilent [PMod AMP3](https://reference.digilentinc.com/reference/pmod/pmodamp3/start) - output for headphones
 
 
 
