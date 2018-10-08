@@ -100,7 +100,7 @@ Volume and pitch oscillators must have different frequencies.
 
 Usually volume oscillator frequency is selected to be lower - winding length twice longer than for pitch oscillator helps.
 
-![Inductor Construction](https://fpga-theremin.github.io/theremin/images/construction/oscillator_inductors_winding.jpg)
+![Inductors ready](https://fpga-theremin.github.io/theremin/images/construction/oscillator_inductors_winding.jpg)
 
 
 
