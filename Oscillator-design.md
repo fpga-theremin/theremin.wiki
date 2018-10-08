@@ -100,11 +100,15 @@ Volume and pitch oscillators must have different frequencies.
 
 Usually volume oscillator frequency is selected to be lower - winding length twice longer than for pitch oscillator helps.
 
+![Inductor Construction](https://fpga-theremin.github.io/theremin/images/construction/oscillator_inductors_winding.jpg)
+
+
 
 Interface connector
 -------------------
 
 3-wire interface is enough:
+
 * Vcc 3.3V
 * GND
 * OSC out signal (3.3V CMOS logic level square, duty cycle ~50%)
@@ -127,4 +131,6 @@ PCB in DipTrace format, as well as gerber files are share [here on git](https://
 
 This design is [shared on DirtyPCBs](http://dirtypcbs.com/store/designer/details/Buggins/6143/digital-theremin-oscillator) site as well.
 
+Soldered PCB:
 
+![Osc PCB soldered](https://fpga-theremin.github.io/theremin/images/construction/oscillator_pcb_soldered.jpg)
