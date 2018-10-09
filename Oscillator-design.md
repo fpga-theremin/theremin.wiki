@@ -134,3 +134,13 @@ This design is [shared on DirtyPCBs](http://dirtypcbs.com/store/designer/details
 Soldered PCB:
 
 ![Osc PCB soldered](https://fpga-theremin.github.io/theremin/images/construction/oscillator_pcb_soldered.jpg)
+
+Oscillator PCBs with mounted coils:
+
+![Volume oscillator](https://fpga-theremin.github.io/theremin/images/construction/oscillator_assembled_volume.jpg)
+
+![Pitch oscillator](https://fpga-theremin.github.io/theremin/images/construction/oscillator_assembled_pitch.jpg)
+
+![Oscillator back side](https://fpga-theremin.github.io/theremin/images/construction/oscillator_assembled_antenna_connector.jpg)
+
+
