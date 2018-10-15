@@ -81,15 +81,26 @@ Wooden bars at corners to screw cover to:
 
 Assembled and polished. Comparing with Etherwave.
 
-![Oscillator PCB Photo](https://fpga-theremin.github.io/theremin/images/construction/cabinet_glued_on_etherwave.jpg)
+![cabinet glued and polished](https://fpga-theremin.github.io/theremin/images/construction/cabinet_glued_on_etherwave.jpg)
 
+Dark color, varnished:
+
+![colored varnished](https://fpga-theremin.github.io/theremin/images/construction/cabinet_with_panels_and_antenna_mounts.jpg)
 
 Making front and back panels
 ----------------------------
 
 Use aluminum angle profile 40x20x2mm.
 
-TODO...
+![panels and antenna mounts](https://fpga-theremin.github.io/theremin/images/construction/cabinet_with_panels_and_antenna_mounts_without_cover.jpg)
+
+
+Mounting antennas
+-----------------
+
+Cabinet has holes for 1/2" mounts.
+
+
 
 Mounting Waveshare 4.3" LCD on cabinet cover
 --------------------------------------------
