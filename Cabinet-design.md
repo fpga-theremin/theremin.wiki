@@ -100,6 +100,7 @@ Mounting antennas
 
 Cabinet has holes for 1/2" mounts.
 
+Use fittings for 10mm chromed water pipes.
 
 
 Mounting Waveshare 4.3" LCD on cabinet cover
