@@ -1,3 +1,8 @@
+This article describes classic theremin cabinet design suitable for most of analog and digital theremin projects.
+
+Easy to reproduce - plywood laser cut based, "plumbing" antenna mounts.
+
+
 Form factor
 -----------
 
