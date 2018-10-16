@@ -99,13 +99,27 @@ Use aluminum angle profile 40x20x2mm.
 
 ![panels and antenna mounts](https://fpga-theremin.github.io/theremin/images/construction/cabinet_with_panels_and_antenna_mounts_without_cover.jpg)
 
+Mic stand mount
+---------------
+
+Use 3/8" mic stand mount from Atlas Sound:
+
+![mic stand mount](https://fpga-theremin.github.io/theremin/images/construction/atlas_sound_mic_stand_mount.jpg)
+
+![cabinet bottom view](https://fpga-theremin.github.io/theremin/images/construction/cabinet_bottom_view_mic_stand_mount.jpg)
+
 
 Mounting antennas
 -----------------
 
 Cabinet has holes for 1/2" mounts.
 
-Use fittings for 10mm chromed water pipes.
+Use fittings for 10mm 50cm chromed copper/brass water pipes.
+
+![antenna pipe side 1](https://fpga-theremin.github.io/theremin/images/construction/antenna_pipe_1.jpg)
+![antenna pipe side 2](https://fpga-theremin.github.io/theremin/images/construction/antenna_pipe_2.jpg)
+
+![cabinet with antennas](https://fpga-theremin.github.io/theremin/images/construction/cabinet_on_mic_stand.jpg)
 
 
 Mounting Waveshare 4.3" LCD on cabinet cover
