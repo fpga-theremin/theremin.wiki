@@ -24,6 +24,8 @@ Cover
 * LCD touch screen
 * Optional speaker(s) may be useful sometimes
 
+If you don't need LCD, edit InkScape design file.
+
 Front panel controls / sockets
 ------------------------------
 
@@ -55,6 +57,8 @@ Laser cut design file for 8mm birch plywood:
 ![Cabinet laser cut design](https://fpga-theremin.github.io/theremin/images/construction/cabinet_plywood_laser_cut_design.png)
 
 If you don't need screen on top cover, just edit design with InkScape and remove rectangle hole and mounting holes from cover.
+
+NOTE: antenna mounting holes are too small for 1/2" fittings. They should be 20-21mm instead of 19mm diameter.
 
 Trying to assemble - checking if all sizes are correct:
 
@@ -92,8 +96,9 @@ Dark color, varnished:
 
 ![colored varnished](https://fpga-theremin.github.io/theremin/images/construction/cabinet_with_panels_and_antenna_mounts.jpg)
 
-Making front and back panels
-----------------------------
+
+Designing front and back panels
+-------------------------------
 
 Use aluminum angle profile 40x20x2mm.
 
@@ -116,8 +121,7 @@ Cabinet has holes for 1/2" mounts.
 
 Use fittings for 10mm 50cm chromed copper/brass water pipes.
 
-![antenna pipe side 1](https://fpga-theremin.github.io/theremin/images/construction/antenna_pipe_1.jpg)
-![antenna pipe side 2](https://fpga-theremin.github.io/theremin/images/construction/antenna_pipe_2.jpg)
+![antenna pipe side 1](https://fpga-theremin.github.io/theremin/images/construction/antenna_pipe_1.jpg) ![antenna pipe side 2](https://fpga-theremin.github.io/theremin/images/construction/antenna_pipe_2.jpg)
 
 ![cabinet with antennas](https://fpga-theremin.github.io/theremin/images/construction/cabinet_on_mic_stand.jpg)
 
